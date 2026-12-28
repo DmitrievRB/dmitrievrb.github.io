@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Руслан Дмитриев (DmitrievRB) — Python / Desktop-разработчик</title>
-  <meta name="description" content="Портфолио Руслана Дмитриева (DmitrievRB): Python / Desktop-разработка, UI на PySide6 и DSP-обработка звука. Флагманский проект — SpeechClarity.">
-  <meta property="og:title" content="Руслан Дмитриев (DmitrievRB) — Python / Desktop-разработчик">
-  <meta property="og:description" content="Прикладные Windows-приложения, интерфейсы на PySide6 и обработка звука. Флагманский проект — SpeechClarity (v0.1.0-beta).">
+  <title>Руслан Дмитриев (DmitrievRB) — Desktop &amp; Cross-Platform разработчик</title>
+  <meta name="description" content="Портфолио Руслана Дмитриева (DmitrievRB): прикладные локальные приложения для Windows и Android. Проекты: Источник (MyRreader) и SpeechClarity.">
+  <meta property="og:title" content="Руслан Дмитриев (DmitrievRB) — Desktop &amp; Cross-Platform разработчик">
+  <meta property="og:description" content="Мастерская прикладных программ: экосистема осознанного чтения «Источник (MyRreader)» (release-1.2) и речевая настройка звука SpeechClarity (v1.0.0).">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/hero_banner.png">
+  <meta property="og:image" content="https://dmitrievrb.github.io/assets/hero_banner.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,6 +18,7 @@
 <body>
   <div class="ambient-glow ambient-glow--top" aria-hidden="true"></div>
   <div class="ambient-glow ambient-glow--mid" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--warm" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -27,7 +28,7 @@
       </a>
       <nav class="site-nav" aria-label="Основная навигация">
         <a href="#about">О себе</a>
-        <a href="#project">SpeechClarity</a>
+        <a href="#projects">Проекты</a>
         <a href="#stack">Стек</a>
         <a href="#contacts">Контакты</a>
       </nav>
@@ -54,26 +55,18 @@
               >
               <span class="avatar-fallback" aria-hidden="true">РД</span>
             </div>
-            <div class="role-badge">Python / Desktop-разработчик · UI &amp; Audio DSP</div>
+            <div class="role-badge">Desktop &amp; Cross-Platform · Go / Python / Kotlin</div>
           </div>
 
           <h1 class="hero-title">Руслан Дмитриев</h1>
           <p class="hero-lead">
-            Создаю прикладные настольные приложения для Windows с понятными интерфейсами на PySide6
-            и локальной обработкой звука. Делаю упор на инженерную аккуратность, удобный UX без лишней
-            сложности и автономную работу без облачных зависимостей.
+            Создаю автономные прикладные приложения для Windows и Android: от экосистемы осознанного
+            чтения с локальной синхронизацией и AI-инструментами до обработки аудиосигналов в реальном
+            времени. Делаю упор на модульную архитектуру, понятный UX и контроль данных у пользователя.
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn--primary" href="#project">Смотреть SpeechClarity</a>
-            <a
-              class="btn btn--secondary"
-              href="https://github.com/DmitrievRB/SpeechClarity/releases/tag/v0.1.0-beta"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Скачать v0.1.0-beta
-            </a>
+            <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
             <a
               class="btn btn--ghost"
               href="https://github.com/DmitrievRB"
@@ -85,287 +78,618 @@
           </div>
         </div>
 
-        <!-- Interactive 6-band L/R EQ Card -->
-        <aside class="eq-card" aria-label="Интерактивная иллюстрация 6-полосного L/R эквалайзера SpeechClarity">
-          <div class="eq-card__header">
-            <div>
-              <p class="eq-card__eyebrow">Визуализация DSP · SpeechClarity</p>
-              <h2 class="eq-card__title">6-полосный L/R эквалайзер</h2>
-            </div>
-            <span class="eq-card__range mono">500 Гц – 6 кГц</span>
-          </div>
-
-          <div class="eq-toggle" role="group" aria-label="Режим обработки звука">
-            <button
-              type="button"
-              class="eq-toggle__btn"
-              id="eqFlatBtn"
-              aria-pressed="false"
+        <!-- Portfolio Workshop Showcase Card -->
+        <aside class="showcase-card" aria-label="Витрина проектов DmitrievRB">
+          <div class="showcase-card__media">
+            <img
+              src="./assets/hero_banner.png"
+              alt="Коллаборация проектов DmitrievRB — настольные и мобильные приложения"
+              class="showcase-card__banner"
+              width="640"
+              height="360"
             >
-              До (Flat)
-            </button>
-            <button
-              type="button"
-              class="eq-toggle__btn is-active"
-              id="eqEnhancedBtn"
-              aria-pressed="true"
-            >
-              После (SpeechClarity)
-            </button>
+            <div class="showcase-card__scrim" aria-hidden="true"></div>
+            <div class="showcase-card__badge mono">Линейка проектов · DmitrievRB</div>
           </div>
 
-          <div class="eq-canvas-wrap">
-            <canvas id="eqCanvas" width="520" height="240" aria-label="График частотной характеристики левого и правого каналов">
-              Интерактивный график 6-полосного L/R эквалайзера (500 Гц – 6 кГц).
-            </canvas>
-          </div>
+          <div class="showcase-list">
+            <a class="showcase-item showcase-item--warm" href="#project-myrreader">
+              <div class="showcase-item__info">
+                <span class="showcase-item__dot showcase-item__dot--warm" aria-hidden="true"></span>
+                <div>
+                  <div class="showcase-item__title">Источник (MyRreader)</div>
+                  <div class="showcase-item__meta">Windows + Android · чтение и синхронизация</div>
+                </div>
+              </div>
+              <span class="showcase-item__ver mono">release-1.2</span>
+            </a>
 
-          <div class="eq-legend">
-            <div class="eq-legend__items">
-              <span class="legend-item">
-                <span class="legend-dot legend-dot--left" aria-hidden="true"></span>
-                Левый канал (L)
-              </span>
-              <span class="legend-item">
-                <span class="legend-dot legend-dot--right" aria-hidden="true"></span>
-                Правый канал (R)
-              </span>
+            <a class="showcase-item showcase-item--cool" href="#project-speechclarity">
+              <div class="showcase-item__info">
+                <span class="showcase-item__dot showcase-item__dot--cool" aria-hidden="true"></span>
+                <div>
+                  <div class="showcase-item__title">SpeechClarity</div>
+                  <div class="showcase-item__meta">Windows · аудиометрия и DSP</div>
+                </div>
+              </div>
+              <span class="showcase-item__ver mono">v1.0.0</span>
+            </a>
+
+            <div class="showcase-item showcase-item--future" aria-label="Новые проекты в разработке">
+              <div class="showcase-item__info">
+                <span class="showcase-item__dot showcase-item__dot--future" aria-hidden="true"></span>
+                <div>
+                  <div class="showcase-item__title">+ Новые проекты</div>
+                  <div class="showcase-item__meta">Линейка прикладных утилит развивается</div>
+                </div>
+              </div>
+              <span class="showcase-item__ver mono">в работе</span>
             </div>
-            <span class="eq-status mono" id="eqStatusLabel">Усиление согласных 2–6 кГц</span>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- Featured Project: SpeechClarity -->
-    <section id="project" class="section project-section">
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
       <div class="container">
-        <div class="section-header">
-          <p class="section-eyebrow">Флагманский проект</p>
-          <h2 class="section-title">SpeechClarity</h2>
-          <p class="section-subtitle">
-            Локальное приложение для речевой аудиометрии и персональной настройки звука на Windows.
-            Повышает разборчивость согласных (2–6 кГц) раздельно для левого и правого уха — без
-            избыточного задирания общей громкости.
+        <div class="projects-top">
+          <div class="section-header section-header--compact">
+            <p class="section-eyebrow">Портфолио</p>
+            <h2 class="section-title">Проекты</h2>
+            <p class="section-subtitle">
+              Независимые локальные продукты для повседневной работы, чтения и звука — без навязанных
+              подписок и облачной привязки.
+            </p>
+          </div>
+
+          <nav class="project-pills" aria-label="Быстрый переход к проекту">
+            <a class="project-pill project-pill--warm" href="#project-myrreader">
+              <span class="project-pill__dot" aria-hidden="true"></span>
+              <span>Источник (MyRreader)</span>
+              <span class="mono project-pill__ver">release-1.2</span>
+            </a>
+            <a class="project-pill project-pill--cool" href="#project-speechclarity">
+              <span class="project-pill__dot" aria-hidden="true"></span>
+              <span>SpeechClarity</span>
+              <span class="mono project-pill__ver">v1.0.0</span>
+            </a>
+          </nav>
+        </div>
+
+        <!-- Project 1: Источник (MyRreader) -->
+        <article id="project-myrreader" class="project-block project-block--warm">
+          <div class="project-header">
+            <p class="section-eyebrow section-eyebrow--warm">Проект 01 · Windows + Android</p>
+            <h3 class="project-title">Источник (MyRreader)</h3>
+            <p class="section-subtitle">
+              Кроссплатформенная экосистема для осознанного чтения (<code>.fb2</code>, <code>.fb2.zip</code>,
+              <code>.epub</code>): единый Canvas 2D-движок на ПК и смартфоне, мульти-транспортная
+              синхронизация, картотека цитат с локальным анализом и изучение английского в контексте.
+            </p>
+          </div>
+
+          <div class="project-hero-card project-hero-card--warm">
+            <div class="project-banner-wrap project-banner-wrap--warm">
+              <img
+                src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/images/hero_banner.png"
+                alt="Баннер проекта Источник (MyRreader) — единая экосистема осознанного чтения для Windows и Android"
+                class="project-banner"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+              >
+              <div class="banner-fallback" aria-hidden="true">
+                <span class="banner-fallback__title">Источник (MyRreader)</span>
+                <span class="banner-fallback__sub">Единая экосистема осознанного чтения для Windows и Android</span>
+              </div>
+            </div>
+
+            <div class="project-meta-bar">
+              <div class="badge-row" aria-label="Метки проекта Источник">
+                <span class="badge badge--warm mono">release-1.2</span>
+                <span class="badge">Windows + Android</span>
+                <span class="badge mono">Go + Wails v2</span>
+                <span class="badge mono">Kotlin + Compose</span>
+                <span class="badge mono">SQLite WAL</span>
+              </div>
+              <div class="project-links">
+                <a
+                  class="btn btn--warm btn--sm"
+                  href="https://github.com/DmitrievRB/MyRreader"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Репозиторий на GitHub
+                </a>
+                <a
+                  class="btn btn--secondary btn--sm"
+                  href="https://github.com/DmitrievRB/MyRreader/releases/tag/release-1.2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Скачать release-1.2
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Feature Cards -->
+          <div class="features-grid features-grid--warm">
+            <article class="card feature-card">
+              <div class="feature-card__index feature-card__index--warm mono">01</div>
+              <h4 class="feature-card__title">Связка «ПК + Android» и общий движок</h4>
+              <p class="feature-card__text">
+                Единый Canvas 2D-рендерер чтения на обеих платформах: русские переносы (Кнута–Ляна),
+                всплывающие сноски FB2, произвольные цвета и шрифты, а также точное совпадение якорей
+                <code>TextQuoteSelector</code> и позиций чтения.
+              </p>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card__index feature-card__index--warm mono">02</div>
+              <h4 class="feature-card__title">Мульти-транспортная синхронизация</h4>
+              <p class="feature-card__text">
+                4 независимых канала: прямой обмен по домашнему Wi-Fi (LAN <code>TLS ECDSA</code> +
+                QR/SAS, мультипрофильный хаб), Яндекс.Диск (REST / WebDAV), Google Drive
+                (<code>drive.file</code> + legacy) и локальная папка для Syncthing / NAS.
+              </p>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card__index feature-card__index--warm mono">03</div>
+              <h4 class="feature-card__title">Цитаты, Картотека и «Осмысление»</h4>
+              <p class="feature-card__text">
+                Быстрый захват цитат, ролей и тегов без отрыва от чтения на ПК и Android. На компьютере
+                доступны Картотека и Слой 2 «Осмысление»: кластеризация мыслей и матрица аргументов
+                через автономный Go-движок или локальную <strong>LM Studio</strong>.
+              </p>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card__index feature-card__index--warm mono">04</div>
+              <h4 class="feature-card__title">«Английский в контексте» и профили</h4>
+              <p class="feature-card__text">
+                Генерация языковых слоёв через локальную LLM, аккуратные вкрапления прямо в текст,
+                нативный офлайн-TTS и проверки слов на Android. На ПК реализованы семейные профили с
+                изолированными библиотеками и общим кэшем шрифтов.
+              </p>
+            </article>
+          </div>
+
+          <!-- Engineering Strip -->
+          <div class="engineering-strip" aria-label="Инженерные детали Источник (MyRreader)">
+            <div class="eng-item">
+              <span class="eng-item__label">Архитектура</span>
+              <span class="eng-item__value mono">Go 1.27 · Wails v2 · Kotlin · Compose</span>
+            </div>
+            <div class="eng-item">
+              <span class="eng-item__label">Хранение</span>
+              <span class="eng-item__value mono">SQLite WAL (no CGO) · Room</span>
+            </div>
+            <div class="eng-item">
+              <span class="eng-item__label">Читалка</span>
+              <span class="eng-item__value mono">Canvas 2D · TextQuoteSelector · FB2/EPUB</span>
+            </div>
+            <div class="eng-item">
+              <span class="eng-item__label">Синхронизация</span>
+              <span class="eng-item__value mono">LAN TLS/SAS · Yandex · Drive · Folder</span>
+            </div>
+          </div>
+
+          <!-- MyRreader Gallery -->
+          <div class="gallery-block">
+            <div class="gallery-header">
+              <h4 class="gallery-title">Галерея интерфейса: ПК и Android</h4>
+              <p class="gallery-hint">Нажмите на скриншот, чтобы открыть в полном размере</p>
+            </div>
+
+            <div class="gallery-grid" data-gallery="myrreader">
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_library_shelf.png"
+                data-caption="ПК: Библиотека — «Уютный кабинет архивариуса»"
+                aria-label="Открыть скриншот: ПК — Библиотека «Уютный кабинет архивариуса»"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_library_shelf.png"
+                    alt="ПК: Библиотека — «Уютный кабинет архивариуса»"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">pc_library_shelf.png</span>
+                </span>
+                <span class="gallery-caption">ПК: Библиотека — «Уютный кабинет архивариуса»</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/android_library_shelf.png"
+                data-caption="Android: Мобильная библиотека (Jetpack Compose)"
+                aria-label="Открыть скриншот: Android — Мобильная библиотека"
+              >
+                <span class="gallery-thumb-wrap gallery-thumb-wrap--mobile">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/android_library_shelf.png"
+                    alt="Android: Мобильная библиотека (Jetpack Compose)"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">android_library_shelf.png</span>
+                </span>
+                <span class="gallery-caption">Android: Мобильная библиотека (Compose)</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_reader_spread.png"
+                data-caption="ПК: Режим «Книжный разворот» (Canvas 2D)"
+                aria-label="Открыть скриншот: ПК — Режим «Книжный разворот»"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_reader_spread.png"
+                    alt="ПК: Режим «Книжный разворот» (Canvas 2D)"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">pc_reader_spread.png</span>
+                </span>
+                <span class="gallery-caption">ПК: Режим «Книжный разворот» (Canvas 2D)</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_cardfile_workspace.png"
+                data-caption="ПК: Картотека цитат и Слой 2 «Осмысление»"
+                aria-label="Открыть скриншот: ПК — Картотека цитат и «Осмысление»"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_cardfile_workspace.png"
+                    alt="ПК: Картотека цитат и Слой 2 «Осмысление»"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">pc_cardfile_workspace.png</span>
+                </span>
+                <span class="gallery-caption">ПК: Картотека цитат и «Осмысление»</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_english_context.png"
+                data-caption="ПК: «Английский в контексте»"
+                aria-label="Открыть скриншот: ПК — «Английский в контексте»"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/pc_english_context.png"
+                    alt="ПК: «Английский в контексте»"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">pc_english_context.png</span>
+                </span>
+                <span class="gallery-caption">ПК: «Английский в контексте»</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/android_reader_screen.png"
+                data-caption="Android: Экран чтения (общий Canvas 2D-движок)"
+                aria-label="Открыть скриншот: Android — Экран чтения"
+              >
+                <span class="gallery-thumb-wrap gallery-thumb-wrap--mobile">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/MyRreader/main/docs/presentations/assets/android_reader_screen.png"
+                    alt="Android: Экран чтения (общий Canvas 2D-движок)"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">android_reader_screen.png</span>
+                </span>
+                <span class="gallery-caption">Android: Экран чтения (общий Canvas 2D-движок)</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: SpeechClarity -->
+        <article id="project-speechclarity" class="project-block project-block--cool">
+          <div class="project-header">
+            <p class="section-eyebrow">Проект 02 · Windows 10/11</p>
+            <h3 class="project-title">SpeechClarity</h3>
+            <p class="section-subtitle">
+              Локальное приложение для речевой аудиометрии и персональной настройки звука на Windows.
+              Повышает разборчивость согласных (2–6 кГц) раздельно для левого и правого уха — без
+              избыточного задирания общей громкости.
+            </p>
+          </div>
+
+          <div class="project-hero-card">
+            <div class="project-banner-wrap">
+              <img
+                src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/hero_banner.png"
+                alt="Баннер проекта SpeechClarity — персональная речевая настройка звука и скрининг слуха для Windows"
+                class="project-banner"
+                loading="lazy"
+                onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+              >
+              <div class="banner-fallback" aria-hidden="true">
+                <span class="banner-fallback__title">SpeechClarity</span>
+                <span class="banner-fallback__sub">Персональная речевая настройка звука для Windows</span>
+              </div>
+            </div>
+
+            <div class="project-meta-bar">
+              <div class="badge-row" aria-label="Метки проекта SpeechClarity">
+                <span class="badge badge--accent mono">v1.0.0</span>
+                <span class="badge">Windows 10/11</span>
+                <span class="badge mono">Python 3.10+</span>
+                <span class="badge">PySide6 + pyqtgraph</span>
+                <span class="badge">Open Source</span>
+              </div>
+              <div class="project-links">
+                <a
+                  class="btn btn--primary btn--sm"
+                  href="https://github.com/DmitrievRB/SpeechClarity"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Репозиторий на GitHub
+                </a>
+                <a
+                  class="btn btn--secondary btn--sm"
+                  href="https://github.com/DmitrievRB/SpeechClarity/releases/tag/v1.0.0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Скачать релиз v1.0.0
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 6-band L/R EQ Demo inside SpeechClarity -->
+          <div class="eq-inline-wrap">
+            <div class="eq-inline-info">
+              <p class="eq-card__eyebrow">Интерактивное демо · DSP</p>
+              <h4 class="eq-inline-title">Как работает коррекция согласных (2–6 кГц)</h4>
+              <p class="eq-inline-text">
+                Переключайте режим <strong>«До (Flat)»</strong> и <strong>«После (SpeechClarity)»</strong>,
+                чтобы увидеть независимую подстройку частотной характеристики для левого и правого каналов.
+              </p>
+              <div class="eq-legend">
+                <div class="eq-legend__items">
+                  <span class="legend-item">
+                    <span class="legend-dot legend-dot--left" aria-hidden="true"></span>
+                    Левый канал (L)
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-dot legend-dot--right" aria-hidden="true"></span>
+                    Правый канал (R)
+                  </span>
+                </div>
+                <span class="eq-status mono" id="eqStatusLabel">Усиление согласных 2–6 кГц</span>
+              </div>
+            </div>
+
+            <aside class="eq-card" aria-label="Интерактивная иллюстрация 6-полосного L/R эквалайзера SpeechClarity">
+              <div class="eq-card__header">
+                <div>
+                  <p class="eq-card__eyebrow">Визуализация DSP</p>
+                  <h4 class="eq-card__title">6-полосный L/R эквалайзер</h4>
+                </div>
+                <span class="eq-card__range mono">500 Гц – 6 кГц</span>
+              </div>
+
+              <div class="eq-toggle" role="group" aria-label="Режим обработки звука">
+                <button
+                  type="button"
+                  class="eq-toggle__btn"
+                  id="eqFlatBtn"
+                  aria-pressed="false"
+                >
+                  До (Flat)
+                </button>
+                <button
+                  type="button"
+                  class="eq-toggle__btn is-active"
+                  id="eqEnhancedBtn"
+                  aria-pressed="true"
+                >
+                  После (SpeechClarity)
+                </button>
+              </div>
+
+              <div class="eq-canvas-wrap">
+                <canvas id="eqCanvas" width="520" height="240" aria-label="График частотной характеристики левого и правого каналов">
+                  Интерактивный график 6-полосного L/R эквалайзера (500 Гц – 6 кГц).
+                </canvas>
+              </div>
+            </aside>
+          </div>
+
+          <!-- 4 Feature Cards -->
+          <div class="features-grid">
+            <article class="card feature-card">
+              <div class="feature-card__index mono">01</div>
+              <h4 class="feature-card__title">5-шаговый автотест слуха</h4>
+              <p class="feature-card__text">
+                Тональный порог L/R в диапазоне 500–6000 Гц (ISO 226), 4-AFC тест слогов и согласных,
+                слепое A/B сравнение «Было / Стало», настройка 2-band WDRC и калибровка комфортной
+                громкости с автоматическим обходом живой обработки на время теста.
+              </p>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card__index mono">02</div>
+              <h4 class="feature-card__title">Управление звуком и DSP</h4>
+              <p class="feature-card__text">
+                Независимый 6-полосный L/R эквалайзер (500, 1000, 2000, 3000, 4000, 6000 Гц), три
+                главных регулятора — Чёткость (0–10), Динамическое усиление (0–10) и Громкость
+                (−18…+12 дБ), а также стерео-плеер «До / После» с выравниванием громкости.
+              </p>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card__index mono">03</div>
+              <h4 class="feature-card__title">Удобный Desktop UI</h4>
+              <p class="feature-card__text">
+                Интерфейс на PySide6 и pyqtgraph: минималистичный режим прохождения теста без лишних
+                ползунков и цифр дБ, автосохранение конфигурации в <code>results/active_enhancer.json</code>,
+                работа в системном трее и автозапуск Windows с флагом <code>--minimized</code>.
+              </p>
+            </article>
+
+            <article class="card feature-card">
+              <div class="feature-card__index mono">04</div>
+              <h4 class="feature-card__title">Автономность и экспорт</h4>
+              <p class="feature-card__text">
+                Экспорт готовых профилей в Equalizer APO, FXSound, JSON и CSV. Все тесты, аудиограмма,
+                превью «До / После» и экспорт работают автономно; драйвер VB-CABLE требуется только
+                для системной обработки звука Windows в реальном времени.
+              </p>
+            </article>
+          </div>
+
+          <!-- Engineering Strip -->
+          <div class="engineering-strip" aria-label="Инженерные детали SpeechClarity">
+            <div class="eng-item">
+              <span class="eng-item__label">Архитектура</span>
+              <span class="eng-item__value mono">domain · dsp · audio · core · export · ui</span>
+            </div>
+            <div class="eng-item">
+              <span class="eng-item__label">Локальный датасет</span>
+              <span class="eng-item__value mono">48 кГц · mono · −16.0 LUFS</span>
+            </div>
+            <div class="eng-item">
+              <span class="eng-item__label">Сборка</span>
+              <span class="eng-item__value mono">PyInstaller (.exe) + PowerShell</span>
+            </div>
+            <div class="eng-item">
+              <span class="eng-item__label">Контроль качества</span>
+              <span class="eng-item__value mono">pytest · ruff · cli_smoke.py</span>
+            </div>
+          </div>
+
+          <!-- SpeechClarity Gallery -->
+          <div class="gallery-block">
+            <div class="gallery-header">
+              <h4 class="gallery-title">Галерея интерфейса</h4>
+              <p class="gallery-hint">Нажмите на скриншот, чтобы открыть в полном размере</p>
+            </div>
+
+            <div class="gallery-grid" data-gallery="speechclarity">
+              <button
+                type="button"
+                class="gallery-item gallery-item--wide"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/sound_control.png"
+                data-caption="Главный экран «Управление звуком» — 6-полосный L/R эквалайзер и быстрые регуляторы"
+                aria-label="Открыть скриншот: Главный экран «Управление звуком»"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/sound_control.png"
+                    alt="Главный экран «Управление звуком»"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">sound_control.png</span>
+                </span>
+                <span class="gallery-caption">Главный экран «Управление звуком»</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_tone.png"
+                data-caption="Шаг 1: Тональный порог L/R (500–6000 Гц, ISO 226)"
+                aria-label="Открыть скриншот: Шаг 1 — Тональный порог L/R"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_tone.png"
+                    alt="Шаг 1: Тональный порог L/R"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">wizard_tone.png</span>
+                </span>
+                <span class="gallery-caption">Шаг 1: Тональный порог L/R</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_speech.png"
+                data-caption="Шаг 2: Тест слогов и согласных (4-AFC)"
+                aria-label="Открыть скриншот: Шаг 2 — Тест слогов и согласных (4-AFC)"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_speech.png"
+                    alt="Шаг 2: Тест слогов и согласных (4-AFC)"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">wizard_speech.png</span>
+                </span>
+                <span class="gallery-caption">Шаг 2: Тест слогов и согласных (4-AFC)</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_clarity.png"
+                data-caption="Шаг 3: Слепое A/B сравнение чёткости"
+                aria-label="Открыть скриншот: Шаг 3 — Слепое A/B сравнение чёткости"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_clarity.png"
+                    alt="Шаг 3: Слепое A/B сравнение чёткости"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">wizard_clarity.png</span>
+                </span>
+                <span class="gallery-caption">Шаг 3: Слепое A/B сравнение чёткости</span>
+              </button>
+
+              <button
+                type="button"
+                class="gallery-item"
+                data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_done.png"
+                data-caption="Итог калибровки «Было / Стало»"
+                aria-label="Открыть скриншот: Итог калибровки «Было / Стало»"
+              >
+                <span class="gallery-thumb-wrap">
+                  <img
+                    src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_done.png"
+                    alt="Итог калибровки «Было / Стало»"
+                    loading="lazy"
+                    onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
+                  >
+                  <span class="thumb-fallback" aria-hidden="true">wizard_done.png</span>
+                </span>
+                <span class="gallery-caption">Итог калибровки «Было / Стало»</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="disclaimer">
+            <strong>Примечание:</strong> SpeechClarity — персональный инструмент скрининга и настройки
+            звука; не является медицинским изделием и не заменяет консультацию специалиста.
           </p>
-        </div>
-
-        <div class="project-hero-card">
-          <div class="project-banner-wrap">
-            <img
-              src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/hero_banner.png"
-              alt="Баннер проекта SpeechClarity — персональная речевая настройка звука и скрининг слуха для Windows"
-              class="project-banner"
-              loading="lazy"
-              onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
-            >
-            <div class="banner-fallback" aria-hidden="true">
-              <span class="banner-fallback__title">SpeechClarity</span>
-              <span class="banner-fallback__sub">Персональная речевая настройка звука для Windows</span>
-            </div>
-          </div>
-
-          <div class="project-meta-bar">
-            <div class="badge-row" aria-label="Метки проекта">
-              <span class="badge badge--accent mono">v0.1.0-beta</span>
-              <span class="badge">Windows 10/11</span>
-              <span class="badge mono">Python 3.10+</span>
-              <span class="badge">PySide6 + pyqtgraph</span>
-              <span class="badge">Open Source</span>
-            </div>
-            <div class="project-links">
-              <a
-                class="btn btn--primary btn--sm"
-                href="https://github.com/DmitrievRB/SpeechClarity"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Репозиторий на GitHub
-              </a>
-              <a
-                class="btn btn--secondary btn--sm"
-                href="https://github.com/DmitrievRB/SpeechClarity/releases/tag/v0.1.0-beta"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Скачать релиз v0.1.0-beta
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4 Feature Cards -->
-        <div class="features-grid">
-          <article class="card feature-card">
-            <div class="feature-card__index mono">01</div>
-            <h3 class="feature-card__title">5-шаговый автотест слуха</h3>
-            <p class="feature-card__text">
-              Тональный порог L/R в диапазоне 500–6000 Гц (ISO 226), 4-AFC тест слогов и согласных,
-              слепое A/B сравнение «Было / Стало», настройка 2-band WDRC и калибровка комфортной
-              громкости с автоматическим обходом живой обработки на время теста.
-            </p>
-          </article>
-
-          <article class="card feature-card">
-            <div class="feature-card__index mono">02</div>
-            <h3 class="feature-card__title">Управление звуком и DSP</h3>
-            <p class="feature-card__text">
-              Независимый 6-полосный L/R эквалайзер (500, 1000, 2000, 3000, 4000, 6000 Гц), три
-              главных регулятора — Чёткость (0–10), Динамическое усиление (0–10) и Громкость
-              (−18…+12 дБ), а также стерео-плеер «До / После» с выравниванием громкости.
-            </p>
-          </article>
-
-          <article class="card feature-card">
-            <div class="feature-card__index mono">03</div>
-            <h3 class="feature-card__title">Удобный Desktop UI</h3>
-            <p class="feature-card__text">
-              Интерфейс на PySide6 и pyqtgraph: минималистичный режим прохождения теста без лишних
-              ползунков и цифр дБ, автосохранение конфигурации в <code>results/active_enhancer.json</code>,
-              работа в системном трее и автозапуск Windows с флагом <code>--minimized</code>.
-            </p>
-          </article>
-
-          <article class="card feature-card">
-            <div class="feature-card__index mono">04</div>
-            <h3 class="feature-card__title">Автономность и экспорт</h3>
-            <p class="feature-card__text">
-              Экспорт готовых профилей в Equalizer APO, FXSound, JSON и CSV. Все тесты, аудиограмма,
-              превью «До / После» и экспорт работают автономно; драйвер VB-CABLE требуется только
-              для системной обработки звука Windows в реальном времени.
-            </p>
-          </article>
-        </div>
-
-        <!-- Engineering Strip -->
-        <div class="engineering-strip" aria-label="Инженерные детали проекта">
-          <div class="eng-item">
-            <span class="eng-item__label">Архитектура</span>
-            <span class="eng-item__value mono">domain · dsp · audio · core · export · ui</span>
-          </div>
-          <div class="eng-item">
-            <span class="eng-item__label">Локальный датасет</span>
-            <span class="eng-item__value mono">48 кГц · mono · −16.0 LUFS</span>
-          </div>
-          <div class="eng-item">
-            <span class="eng-item__label">Сборка</span>
-            <span class="eng-item__value mono">PyInstaller (.exe) + PowerShell</span>
-          </div>
-          <div class="eng-item">
-            <span class="eng-item__label">Контроль качества</span>
-            <span class="eng-item__value mono">pytest · ruff · cli_smoke.py</span>
-          </div>
-        </div>
-
-        <!-- Interface Gallery -->
-        <div class="gallery-block">
-          <div class="gallery-header">
-            <h3 class="gallery-title">Галерея интерфейса</h3>
-            <p class="gallery-hint">Нажмите на скриншот, чтобы открыть в полном размере</p>
-          </div>
-
-          <div class="gallery-grid">
-            <button
-              type="button"
-              class="gallery-item gallery-item--wide"
-              data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/sound_control.png"
-              data-caption="Главный экран «Управление звуком» — 6-полосный L/R эквалайзер и быстрые регуляторы"
-              aria-label="Открыть скриншот: Главный экран «Управление звуком»"
-            >
-              <span class="gallery-thumb-wrap">
-                <img
-                  src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/sound_control.png"
-                  alt="Главный экран «Управление звуком»"
-                  loading="lazy"
-                  onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
-                >
-                <span class="thumb-fallback" aria-hidden="true">sound_control.png</span>
-              </span>
-              <span class="gallery-caption">Главный экран «Управление звуком»</span>
-            </button>
-
-            <button
-              type="button"
-              class="gallery-item"
-              data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_tone.png"
-              data-caption="Шаг 1: Тональный порог L/R (500–6000 Гц, ISO 226)"
-              aria-label="Открыть скриншот: Шаг 1 — Тональный порог L/R"
-            >
-              <span class="gallery-thumb-wrap">
-                <img
-                  src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_tone.png"
-                  alt="Шаг 1: Тональный порог L/R"
-                  loading="lazy"
-                  onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
-                >
-                <span class="thumb-fallback" aria-hidden="true">wizard_tone.png</span>
-              </span>
-              <span class="gallery-caption">Шаг 1: Тональный порог L/R</span>
-            </button>
-
-            <button
-              type="button"
-              class="gallery-item"
-              data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_speech.png"
-              data-caption="Шаг 2: Тест слогов и согласных (4-AFC)"
-              aria-label="Открыть скриншот: Шаг 2 — Тест слогов и согласных (4-AFC)"
-            >
-              <span class="gallery-thumb-wrap">
-                <img
-                  src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_speech.png"
-                  alt="Шаг 2: Тест слогов и согласных (4-AFC)"
-                  loading="lazy"
-                  onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
-                >
-                <span class="thumb-fallback" aria-hidden="true">wizard_speech.png</span>
-              </span>
-              <span class="gallery-caption">Шаг 2: Тест слогов и согласных (4-AFC)</span>
-            </button>
-
-            <button
-              type="button"
-              class="gallery-item"
-              data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_clarity.png"
-              data-caption="Шаг 3: Слепое A/B сравнение чёткости"
-              aria-label="Открыть скриншот: Шаг 3 — Слепое A/B сравнение чёткости"
-            >
-              <span class="gallery-thumb-wrap">
-                <img
-                  src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_clarity.png"
-                  alt="Шаг 3: Слепое A/B сравнение чёткости"
-                  loading="lazy"
-                  onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
-                >
-                <span class="thumb-fallback" aria-hidden="true">wizard_clarity.png</span>
-              </span>
-              <span class="gallery-caption">Шаг 3: Слепое A/B сравнение чёткости</span>
-            </button>
-
-            <button
-              type="button"
-              class="gallery-item"
-              data-src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_done.png"
-              data-caption="Итог калибровки «Было / Стало»"
-              aria-label="Открыть скриншот: Итог калибровки «Было / Стало»"
-            >
-              <span class="gallery-thumb-wrap">
-                <img
-                  src="https://raw.githubusercontent.com/DmitrievRB/SpeechClarity/main/docs/images/wizard_done.png"
-                  alt="Итог калибровки «Было / Стало»"
-                  loading="lazy"
-                  onerror="this.parentElement.classList.add('img-fallback'); this.remove();"
-                >
-                <span class="thumb-fallback" aria-hidden="true">wizard_done.png</span>
-              </span>
-              <span class="gallery-caption">Итог калибровки «Было / Стало»</span>
-            </button>
-          </div>
-        </div>
-
-        <p class="disclaimer">
-          <strong>Примечание:</strong> SpeechClarity — персональный инструмент скрининга и настройки
-          звука; не является медицинским изделием и не заменяет консультацию специалиста.
-        </p>
+        </article>
       </div>
     </section>
 
@@ -376,28 +700,33 @@
           <p class="section-eyebrow">Инструменты</p>
           <h2 class="section-title">Технологический стек</h2>
           <p class="section-subtitle">
-            Фокус на прикладной Python-разработке, десктопных интерфейсах и цифровой обработке аудиосигналов.
+            Сочетаю Go, Python и Kotlin для создания быстрых автономных инструментов на Windows и Android.
           </p>
         </div>
 
         <div class="stack-grid">
           <article class="card stack-card">
-            <h3 class="stack-card__title">Python и архитектура</h3>
+            <h3 class="stack-card__title">Desktop &amp; Cross-Platform</h3>
             <ul class="tag-list">
+              <li>Go</li>
+              <li>Wails v2</li>
               <li>Python 3.10+</li>
-              <li>Pydantic v2</li>
-              <li>Модульный дизайн</li>
-              <li>CLI</li>
+              <li>PySide6 (Qt6)</li>
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>Canvas 2D</li>
             </ul>
           </article>
 
           <article class="card stack-card">
-            <h3 class="stack-card__title">Desktop UI</h3>
+            <h3 class="stack-card__title">Данные, Sync и Локальный AI</h3>
             <ul class="tag-list">
-              <li>PySide6 (Qt6)</li>
-              <li>pyqtgraph</li>
-              <li>Системный трей</li>
-              <li>UX-мастера</li>
+              <li>SQLite WAL (no CGO)</li>
+              <li>Room</li>
+              <li>LAN TLS / QR</li>
+              <li>Яндекс.Диск / GDrive API</li>
+              <li>OPDS 1.2</li>
+              <li>LM Studio</li>
             </ul>
           </article>
 
@@ -417,8 +746,11 @@
           <article class="card stack-card">
             <h3 class="stack-card__title">Инженерия и сборка</h3>
             <ul class="tag-list">
+              <li>go test · staticcheck</li>
               <li>pytest</li>
               <li>Ruff</li>
+              <li>Vite</li>
+              <li>Gradle</li>
               <li>PyInstaller</li>
               <li>PowerShell</li>
               <li>GitHub Releases</li>
@@ -434,18 +766,24 @@
     <div class="container footer-inner">
       <div>
         <h2 class="footer-title">Контакты и ссылки</h2>
-        <p class="footer-sub">Открыт к обсуждению задач по Python / Desktop-разработке и проектам в области аудио.</p>
+        <p class="footer-sub">Открыт к обсуждению задач по Desktop / Cross-Platform разработке, локальным утилитам и аудио.</p>
       </div>
 
       <div class="footer-links">
         <a href="https://github.com/DmitrievRB" target="_blank" rel="noopener noreferrer">
           GitHub (DmitrievRB)
         </a>
+        <a href="https://github.com/DmitrievRB/MyRreader" target="_blank" rel="noopener noreferrer">
+          Источник (MyRreader)
+        </a>
         <a href="https://github.com/DmitrievRB/SpeechClarity" target="_blank" rel="noopener noreferrer">
           SpeechClarity
         </a>
-        <a href="https://github.com/DmitrievRB/SpeechClarity/releases/tag/v0.1.0-beta" target="_blank" rel="noopener noreferrer">
-          Releases
+        <a href="https://github.com/DmitrievRB/MyRreader/releases/tag/release-1.2" target="_blank" rel="noopener noreferrer">
+          Релизы Источника
+        </a>
+        <a href="https://github.com/DmitrievRB/SpeechClarity/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">
+          Релизы SpeechClarity
         </a>
         <!-- Необязательные контакты — раскомментируйте и укажите свои данные:
         <a href="https://t.me/your_username" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -456,7 +794,7 @@
 
     <div class="container footer-bottom">
       <span>© Руслан Дмитриев (DmitrievRB)</span>
-      <span class="mono">SpeechClarity · v0.1.0-beta</span>
+      <span class="mono">Источник release-1.2 · SpeechClarity v1.0.0</span>
     </div>
   </footer>
 

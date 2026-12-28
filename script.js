@@ -258,15 +258,16 @@
   const lightboxPrev = document.getElementById('lightboxPrev');
   const lightboxNext = document.getElementById('lightboxNext');
 
-  const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+  const galleryGroups = Array.from(document.querySelectorAll('.gallery-grid'));
+  let activeGroupItems = [];
   let activeIndex = -1;
   let lastFocusedEl = null;
 
   function renderLightboxItem(index) {
-    if (!galleryItems.length || !lightboxImage || !lightboxCaption) return;
-    const total = galleryItems.length;
+    if (!activeGroupItems.length || !lightboxImage || !lightboxCaption) return;
+    const total = activeGroupItems.length;
     activeIndex = ((index % total) + total) % total;
-    const item = galleryItems[activeIndex];
+    const item = activeGroupItems[activeIndex];
     const src = item.dataset.src || '';
     const caption = item.dataset.caption || '';
 
@@ -275,8 +276,9 @@
     lightboxCaption.textContent = `${caption} (${activeIndex + 1} / ${total})`;
   }
 
-  function openLightbox(index) {
+  function openLightbox(items, index) {
     if (!lightbox) return;
+    activeGroupItems = items;
     lastFocusedEl = document.activeElement;
     renderLightboxItem(index);
     lightbox.hidden = false;
@@ -294,8 +296,11 @@
     }
   }
 
-  galleryItems.forEach((item, index) => {
-    item.addEventListener('click', () => openLightbox(index));
+  galleryGroups.forEach((group) => {
+    const items = Array.from(group.querySelectorAll('.gallery-item'));
+    items.forEach((item, index) => {
+      item.addEventListener('click', () => openLightbox(items, index));
+    });
   });
 
   if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
